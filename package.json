@@ -1,0 +1,13 @@
+{
+  "name": "saudi-security-control-exhibition",
+  "version": "1.0.0",
+  "private": true,
+  "description": "موقع المعرض والملتقى السعودي للرقابة الأمنية",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}

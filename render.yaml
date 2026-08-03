@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: security-control-expo
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OWNER_ID
+        value: "1000000000"
+      - key: OWNER_PASSWORD
+        sync: false
+      - key: OWNER_USER
+        value: owner
